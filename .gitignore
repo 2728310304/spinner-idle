@@ -1,0 +1,3 @@
+.cocos/
+*.log
+.DS_Store
